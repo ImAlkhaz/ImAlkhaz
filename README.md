@@ -1,10 +1,12 @@
 ## Hey, I'm Sergio Pavez 👋
 
-I'm Developer from Santiago, Chile. I have 2 years of experience in solutions in Telecom Industry, and I'm enthusiast for programming although I studied at the electronic university since then I have dedicated myself to delving deeper into programming, which is my passion.
+I'm a Developer from Santiago, Chile, with 2 years of experience building solutions in the Telecom Industry. Even though I studied Electronic Engineering, I discovered my true passion in programming, and since then I've dedicated myself to deepening my skills and growing as a developer.
 
 ## 🤞 About me
 
-I consider myself a person who seeks practical solutions. I'm passionate about creating solutions that have a real-life purpose. I'm passionate about learning, not only about programming, but also about other areas. I believe that having a humanistic perspective on all the areas I can learn contributes professionally and as a person.
+I consider myself a person who seeks practical and efficient solutions. I'm passionate about creating tools and applications that have a real-world impact. I love learning—not only about programming, but also about other fields that broaden my perspective. I believe that having a humanistic approach to knowledge strengthens me both professionally and personally.
+
+For this reason, I enjoy combining different areas with programming, as I'm constantly exploring new ideas. Recently, I've been experimenting with IoT, a field that first caught my attention during college.
 
 ## 🔧 Thecnical Skill
 
@@ -23,13 +25,13 @@ I consider myself a person who seeks practical solutions. I'm passionate about c
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-### 🗄️ Bases de Datos
+### 🗄️ Data Base
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### 🧩 Herramientas
+### 🧩 Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -40,14 +42,14 @@ I consider myself a person who seeks practical solutions. I'm passionate about c
 **Entel, Santiago**  
 *2023 – 2024*  
 
--  
--  
--  
-- 
+- Provided maintenance and support for critical servers, ensuring high availability.
+- Monitored and resolved real-time incidents.
+- Designed and implemented automated scripts for functional testing in 5G deployment.
+- Developed and deployed RESTful APIs using Apigee.
 
 
 ## 🎓 Education
 - **Postgraduate Diploma in Python and Data Science (in progress)**  
   *Pontificia Universidad Católica de Chile, Santiago*
-- **Electronic Engineering**  
+- **Bachelor’s Degree in Electronic Engineering**  
   *Pontificia Universidad Católica de Valparaíso, Valparaíso*
