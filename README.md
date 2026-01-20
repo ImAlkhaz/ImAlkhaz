@@ -50,7 +50,7 @@ For this reason, I enjoy combining different areas with programming, as I'm cons
 
 
 ## 🎓 Education
-- **Postgraduate Diploma in Python and Data Science (in progress)**  
+- **Postgraduate Diploma in Python and Data Science**  
   *Pontificia Universidad Católica de Chile, Santiago*
 - **Bachelor’s Degree in Electronic Engineering**  
   *Pontificia Universidad Católica de Valparaíso, Valparaíso*
